@@ -1,3 +1,4 @@
+Assignment-  Team Members- Prabhas, Shwetansh, Kushagra, Nishant, Sreyam
 Pinterest Clone Designed Using Django Framework , HTML ,CSS ,DataBase- Supabase, JavaScript
 <br>
 First Register by filling user name, email,password . 
